@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz - QuickCash Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Quiz</h1>
+        <p id="question-text">Quelle est la capitale du Bénin ?</p>
+
+        <!-- Réponses en colonne -->
+        <div class="answers-column">
+            <button class="answer-btn" onclick="checkAnswer(this)">Cotonou</button>
+            <button class="answer-btn" onclick="checkAnswer(this)">Porto-Novo</button>
+            <button class="answer-btn" onclick="checkAnswer(this)">Parakou</button>
+            <button class="answer-btn" onclick="checkAnswer(this)">Abomey</button>
+        </div>
+
+        <p id="points-display">Points : 0</p>
+        <button id="next-btn" onclick="nextQuestion()">Suivant</button>
+    </div>
+</body>
+</html>
